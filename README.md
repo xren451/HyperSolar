@@ -1,26 +1,16 @@
 # HyperSolar：Learning Cloud Dynamics through Hypergraph for Joint Regional and Point Solar Irradiance Forecasting ![Hypergraph](./asset/hypersolar-badge.svg)
 
-HyperSolar is a research codebase for **solar irradiance forecasting at both regional-field and selected-site scales**. The repository contains model code for the V1–V9 design family, a four-dataset data adapter, training utilities, and a separate high-cost 128×128 SolarCube experiment. The prediction target is irradiance (GHI/clear-sky index), not PV power.
+This is the Pytorch implementation of the paper "HyperSolar: Learning Cloud Dynamics through Hypergraph for Joint Regional
+and Point Solar Irradiance Forecasting". In this paper, we propose a novel solar irradiance prediction method on both regional and point scale based on hypergraph architecture.
 
-We study how deterministic spatiotemporal representations, cloud/ramp state, residual diffusion, and hypergraph message passing can be combined for joint field-and-point forecasting. The model registry is intended to make these design choices explicit; reported results must always be tied to the exact dataset adapter, target definition, split, grid, and checkpoint used.
+The motivation of HyperSolar is to capture both spatial context and local patterns and enables message passing across two scales in order to conduct joint predictions.
+
+
 
 ## Architecture
 
 The current four-dataset training adapter implements a V9 Ramp-HG model. In brief, aligned satellite/NWP/context features and observed irradiance histories form the input state; regional and local representations are used to produce forecast queries; hypergraph interactions exchange information across regional and station nodes; and a conditional residual diffusion branch represents forecast uncertainty. Clear-sky geometry is used to form CSI-based predictions and reconstruct GHI.
 
-```mermaid
-flowchart LR
-  A[Satellite and NWP history] --> B[Regional and local state encoders]
-  C[Observed station GHI history] --> B
-  D[Coordinates and solar geometry] --> B
-  B --> E[Regional-field and station forecast queries]
-  E <--> F[Hypergraph message passing\nregional, local, and ramp edges]
-  F --> G[Field and selected-point CSI decoders]
-  G --> H[Clear-sky reconstruction to GHI]
-  G --> I[Conditional residual diffusion]
-  I --> K[Forecast distribution]
-  H --> J[Regional field and point forecasts]
-```
 
 The diagram summarizes the adapter's model flow; individual version files may implement only a subset of these components.
 
