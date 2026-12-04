@@ -12,6 +12,8 @@ The motivation of HyperSolar is to capture both spatial context and local patter
 
 This structure aligned satellite/NWP/context features and observed irradiance histories form the input state; regional and local representations are used to produce forecast queries; hypergraph interactions exchange information across regional and station nodes; and a conditional residual diffusion branch represents forecast uncertainty. Clear-sky geometry is used to form CSI-based predictions and reconstruct GHI.
 
+Cloud Dynamics Encoder (CDE) and Hypergraph Message Passing Module (HMPM) are shown in the next following figures:
+
 ![Cloud_dynamics](./asset/appendix_CLOUD_DYNAMICS_ENCODER_FIG_01.png)
 
 ![Hypergraph](./asset/appendix_HYPERGRAPH_FIG_01.png)
