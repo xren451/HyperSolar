@@ -7,7 +7,7 @@ The motivation of HyperSolar is to capture both spatial context and local patter
 
 ### 🔍 Comparison of multi-modal and baseline models 
 
-
+![Baselines](./asset/compare_baselines.png)
 
 ### Architecture
 
