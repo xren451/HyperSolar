@@ -18,22 +18,6 @@ Cloud Dynamics Encoder (CDE) and Hypergraph Message Passing Module (HMPM) are sh
 
 ![Hypergraph](./asset/appendix_HYPERGRAPH_FIG_01.png)
 
-## Model versions
-
-| Version | Main design | Source |
-|---|---|---|
-| V1 | Deterministic field/point backbone with residual-diffusion components | `code/models/v1_v2_station_models.py`, `code/models/field_point_versions.py` |
-| V2 | Joint radiative-state/CSI and irradiance forecasting with a field/point backbone | `code/models/train_v2_csi_joint.py`, `code/models/train_v2_field_point.py` |
-| V3 | Vision-Swin spatial encoder variant | `code/models/encoder_registry.py` |
-| V4 | Residual-convolution plus ViT encoder variant | `code/models/encoder_registry.py` |
-| V5 | Residual-convolution, Swin local stages, and global ViT interaction | `code/models/encoder_registry.py` |
-| V6 | Validation-fitted clear-sky/SMF forecast fusion gate | `code/models/v6_clear_sky_gate.py` |
-| V7 | Regional/local cloud and ramp features with bidirectional field/point refinement | `code/models/train_v7_branch7.py` |
-| V8 | V3-style encoder with diffusion residuals fed into message refinement | `code/models/train_v8_diffusion_message.py` |
-| V9 | Hypergraph field/point information exchange with conditional residual diffusion; Ramp-HG adds observed-history ramp conditioning | `code/models/v9_cloudstate_hypergraph.py`, `code/models/v9_ramp_hyperedge.py` |
-
-V3–V5 are encoder choices in a shared registry, not three independent end-to-end pipelines. The version files are research implementations; they do not all share a single validated four-dataset training entry point. The runnable four-dataset adapter described below is specifically the V9 Ramp-HG experiment.
-
 ## Datasets
 
 The loader in `code/four_dataset_code/data.py` supports adapters for:
@@ -64,7 +48,7 @@ Create a Python environment with PyTorch, CUDA, NumPy, SciPy, pandas, and pvlib 
 
 ```bash
 cd code/four_dataset_code
-python train.py --dataset CN-Solar --batch 8 --smoke
+python train.py --dataset CN-Solar --batch 8 
 ```
 
 Run a single dataset with early stopping:
