@@ -6,8 +6,10 @@ and Point Solar Irradiance Forecasting". In this paper, we propose a novel solar
 The motivation of HyperSolar is to capture both spatial context and local patterns and enables message passing across two scales in order to conduct joint predictions.
 
 
-
 ## Architecture
+
+![Architecture](./asset/SMF-CVPR-ARCHITECTURE.pdf)
+
 
 The current four-dataset training adapter implements a V9 Ramp-HG model. In brief, aligned satellite/NWP/context features and observed irradiance histories form the input state; regional and local representations are used to produce forecast queries; hypergraph interactions exchange information across regional and station nodes; and a conditional residual diffusion branch represents forecast uncertainty. Clear-sky geometry is used to form CSI-based predictions and reconstruct GHI.
 
