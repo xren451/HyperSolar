@@ -83,20 +83,6 @@ The four-dataset V9 Ramp-HG adapter uses the following defaults:
 
 Training windows are kept within their chronological split. Normalization is fitted on training data only. For controlled comparisons, keep the dataset version, valid-label mask, target scale, spatial grid, forecast origins, and random seed fixed across models.
 
-## SolarCube 128×128 experiment
-
-`code/solarcube_grid128/` contains a separate V9 Ramp-HG large-grid experiment. It maps model inputs to a 128×128 computational grid, while the available target labels remain on the native 120×120 grid. Predictions are mapped back to native resolution for supervision and scoring; this does not create new 128×128 observations.
-
-```bash
-export HYPERSOLAR_REGISTRY_DATA=/path/to/solarcube_inputs
-export HYPERSOLAR_NATIVE120_DATA=/path/to/native120_cache
-export HYPERSOLAR_SOLARCUBE_PREPARED=/path/to/solarcube_prepared
-export HYPERSOLAR_SOLARCUBE_SITELIST=/path/to/site_list.csv
-python code/solarcube_grid128/train_v9_ramp_hg128.py --out /path/to/output
-```
-
-See `code/solarcube_grid128/README.md` for the grid preparation and plotting details.
-
 ## Reproducibility and outputs
 
 Each run should retain its configuration, source revision, training log/history, early-stopping decision, best checkpoint, test truth/prediction archive, metrics, and figures. The current four-dataset trainer optimizes joint field-and-point CSI/GHI losses with a diffusion loss, but its test-evaluation archive and reported metrics currently cover the selected point only; field test metrics/predictions need a matching evaluator before claiming field-level test results. It writes `config.json`, `training_history.json`, `metrics.json`, `test_predictions.npz`, and `DONE.json` in the dataset result directory. Do not compare a run unless its test split and target protocol match the reference.
