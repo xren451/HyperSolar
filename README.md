@@ -8,12 +8,13 @@ The motivation of HyperSolar is to capture both spatial context and local patter
 
 ## Architecture
 
-![Architecture](./asset/SMF-CVPR-ARCHITECTURE.pdf)
+![Architecture](./asset/SMF-CVPR-ARCHITECTURE_01.png)
 
-The current four-dataset training adapter implements a V9 Ramp-HG model. In brief, aligned satellite/NWP/context features and observed irradiance histories form the input state; regional and local representations are used to produce forecast queries; hypergraph interactions exchange information across regional and station nodes; and a conditional residual diffusion branch represents forecast uncertainty. Clear-sky geometry is used to form CSI-based predictions and reconstruct GHI.
+This structure aligned satellite/NWP/context features and observed irradiance histories form the input state; regional and local representations are used to produce forecast queries; hypergraph interactions exchange information across regional and station nodes; and a conditional residual diffusion branch represents forecast uncertainty. Clear-sky geometry is used to form CSI-based predictions and reconstruct GHI.
 
+![Cloud_dynamics](./asset/appendix_CLOUD_DYNAMICS_ENCODER_FIG_01.png)
 
-The diagram summarizes the adapter's model flow; individual version files may implement only a subset of these components.
+![Hypergraph](./asset/appendix_HYPERGRAPH_FIG_01.png)
 
 ## Model versions
 
