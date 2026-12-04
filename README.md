@@ -1,4 +1,4 @@
-# HyperSolar：Learning Cloud Dynamics through Hypergraph for Joint Regional and Point Solar Irradiance Forecasting ![Hypergraph](./asset/hypergraph-badge.svg)
+# HyperSolar：Learning Cloud Dynamics through Hypergraph for Joint Regional and Point Solar Irradiance Forecasting ![Hypergraph](./asset/hypersolar-badge.svg)
 
 HyperSolar is a research codebase for **solar irradiance forecasting at both regional-field and selected-site scales**. The repository contains model code for the V1–V9 design family, a four-dataset data adapter, training utilities, and a separate high-cost 128×128 SolarCube experiment. The prediction target is irradiance (GHI/clear-sky index), not PV power.
 
