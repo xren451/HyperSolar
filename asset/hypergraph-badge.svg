@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="30" viewBox="0 0 174 30" role="img" aria-labelledby="badge-title badge-description">
+  <title id="badge-title">hypergraph</title>
+  <desc id="badge-description">Custom HyperSolar badge: a multicolor hypergraph icon and the word hypergraph. Icon adapted from Wikimedia Commons, Hypergraph-wikipedia.svg, by Pgdx based on work by Kilom691. Node labels removed and strokes strengthened. Badge licensed CC BY-SA 3.0; see ATTRIBUTION.md for details.</desc>
+  <!-- Icon source: https://commons.wikimedia.org/wiki/File:Hypergraph-wikipedia.svg ; License: https://creativecommons.org/licenses/by-sa/3.0/ -->
+  <defs>
+    <clipPath id="badge-corners"><rect width="174" height="30" rx="4.5"/></clipPath>
+    <linearGradient id="badge-lilac" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#d3b3cc"/><stop offset="1" stop-color="#b994ac"/>
+    </linearGradient>
+    <linearGradient id="badge-plum" x1="0" y1="0" x2="0.8" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#504967"/><stop offset="1" stop-color="#3c3658"/>
+    </linearGradient>
+    <g id="badge-wordmark" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path transform="translate(0 0)" d="M1 2.7v12 M1 6.2h6.4q2.7 0 2.7 2.4v6.1"/>
+      <path transform="translate(12 0)" d="M1 6.2v6.2q0 2.3 2.5 2.3h6.6 M10.1 6.2v10.1q0 2.1-2.4 2.1H1.6"/>
+      <path transform="translate(24 0)" d="M1 18.4V6.2h6.7q2.4 0 2.4 2.3v3.9q0 2.3-2.4 2.3H1"/>
+      <path transform="translate(36 0)" d="M10.1 14.7H3.4q-2.4 0-2.4-2.3V8.5q0-2.3 2.4-2.3h4.3q2.4 0 2.4 2.3v1.7H1"/>
+      <path transform="translate(48 0)" d="M1 14.7V6.2h4.8q2.2 0 2.4 1.6"/>
+      <path transform="translate(58 0)" d="M10.1 14.2H3.4Q1 14.2 1 12V8.5q0-2.3 2.4-2.3h6.7v10q0 2.2-2.3 2.2H1.9"/>
+      <path transform="translate(70 0)" d="M1 14.7V6.2h4.8q2.2 0 2.4 1.6"/>
+      <path transform="translate(80 0)" d="M1.4 6.2h6.3q2.4 0 2.4 2.3v6.2H3.2q-2.2 0-2.2-2.1v-.5Q1 10 3.2 10h6.9"/>
+      <path transform="translate(92 0)" d="M1 18.4V6.2h6.7q2.4 0 2.4 2.3v3.9q0 2.3-2.4 2.3H1"/>
+      <path transform="translate(104 0)" d="M1 2.7v12 M1 6.2h6.4q2.7 0 2.7 2.4v6.1"/>
+    </g>
+  </defs>
+  <g clip-path="url(#badge-corners)">
+    <path fill="url(#badge-plum)" d="M0 0h174v30H0z"/>
+    <path fill="url(#badge-lilac)" d="M0 0h48v30H0z"/>
+    <path d="M48 0v30" stroke="#301e36" stroke-opacity=".17"/>
+    <g transform="translate(5.3 1.4) scale(.143)">
+        <path d="M13.523 146.263c-8.956-30.733 15.606-55.628 43.013-35.568 15.441 11.301 10.857 36.346-2.068 48.249-17.56 16.17-34.897 8.076-40.945-12.681z" fill="#bda2cb" fill-opacity=".76" stroke="#2d1931" stroke-width="2.7"/>
+        <path d="M151.327 66.16c-41.803-4.888-82.129 17.278-121.823 18.92C15.357 83.14 3.427 66.372 9.827 54.464 23.029 29.896 83.287 3.19 112.853 5.24c20.24 1.404 38.503 12.055 58.419 15.143 20.62 3.197 41.967-6.842 62.108-.104 24.725 10.577 26.327 39.06 9.452 57.25-11.124 9.986-28.03 12.558-41.324 5.087-16.088-7.695-32.002-16.296-50.18-16.456z" fill="#ffff8f" fill-opacity=".76" stroke="#2d1931" stroke-width="2.7"/>
+        <path d="M196.594 93.004c-7.127 19.755 68.256 56.951 18.79 71.212-57.6 7.155-107.85-22.326-115.142-29.16-24.824-19.118-14.072-36.03 13.204-40.977 16.4-.166 32.02-3.758 44.049-13.51 11.77-9.543 9.007-11.228 8.982-24.271-.047-24.923 15.181-28.596 35.345-30.672 19.8 1.423 33.773 10.238 33.514 21.425-1.895 22.001-28.879 28.533-38.742 45.953z" fill="#66f760" fill-opacity=".76" stroke="#2d1931" stroke-width="2.7"/>
+        <path d="M111.238 15.708c-12.372.055-23.99 11.423-29.33 22.008-6.244 15.946 9.425 23.077 22.797 20.764 20.14-5.069 41.066-10.457 61.99-7.452 10.579 1.931 19.398 8.644 28.723 13.627 18.791 9.363 42.53-13.715 27.306-27.086-11.674-10.326-30.203-2.909-44.785-2.968-11.903.185-23.988-1.828-35.434-5.285-10.944-3.368-19.345-13.67-31.267-13.608z" fill="#ff908c" fill-opacity=".76" stroke="#2d1931" stroke-width="2.7"/>
+        <path d="M41.143 68.82a4.82 4.82 0 1 1-9.639 0 4.82 4.82 0 1 1 9.64 0z" fill="#2d1931" stroke="#2d1931" stroke-width="3.6"/>
+        <path d="M109.607 34.216a4.82 4.82 0 1 1-9.639 0 4.82 4.82 0 1 1 9.64 0zm95.309 10.382a4.82 4.82 0 1 1-9.64 0 4.82 4.82 0 1 1 9.64 0zm-83.09 76.434a4.82 4.82 0 1 1-9.64 0 4.82 4.82 0 1 1 9.64 0zm81.774 23.341a4.82 4.82 0 1 1-9.638 0 4.82 4.82 0 1 1 9.639 0zm-61.912 25.559a4.82 4.82 0 1 1-9.64 0 4.82 4.82 0 1 1 9.64 0zM40.543 142.949a4.82 4.82 0 1 1-9.64 0 4.82 4.82 0 1 1 9.64 0z" fill="#2d1931" stroke="#2d1931" stroke-width="3.6"/>
+    </g>
+    <use href="#badge-wordmark" transform="translate(55 5.2)" stroke="#20172b" stroke-opacity=".75" stroke-width="2.55"/>
+    <use href="#badge-wordmark" transform="translate(55 4.25)" stroke="#fffaff" stroke-width="1.85"/>
+  </g>
+</svg>
